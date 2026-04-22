@@ -3,9 +3,9 @@
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00F5FF&center=true&vCenter=true&width=700&lines=Building+the+Web%2C+One+Stack+at+a+Time+%F0%9F%9A%80;MERN+Stack+%7C+WebRTC+%7C+Socket.IO+Developer;Open+to+Full-Time+Opportunities+%F0%9F%8C%9F;Let%27s+Build+Something+Incredible+Together!)](https://git.io/typing-svg)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/khandokar-rashidul-islam)
+[![Portfolio](https://img.shields.io/badge/Portfolio-%2300f5ff.svg?style=for-the-badge&logo=About.me&logoColor=black)](https://kri11.vercel.app/)
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](https://mail.google.com/mail/?view=cm&to=khandokarrashidulislam.kri@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)](https://github.com/khandokar-rashidul-islam)
-[![Portfolio](https://img.shields.io/badge/Portfolio-%2300f5ff.svg?style=for-the-badge&logo=About.me&logoColor=black)](#)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:khandokarrashidulislam.kri@gmail.com)
 [![Profile Views](https://komarev.com/ghpvc/?username=khandokar-rashidul-islam&style=for-the-badge&color=00f5ff&label=PROFILE+VIEWS)](https://github.com/khandokar-rashidul-islam)
 
 ---
@@ -158,7 +158,7 @@ A full-featured team project with role-based dashboards for Admin, HR, and Emplo
 
 I'm actively looking for **full-time opportunities** where I can contribute, grow, and deliver quality software. Whether it's a question, a collaboration idea, or a job offer — my inbox is always open!
 
-[![Email Me](https://img.shields.io/badge/Email%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:khandokarrashidulislam.kri@gmail.com)
+[![GEmail Me](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](https://mail.google.com/mail/?view=cm&to=khandokarrashidulislam.kri@gmail.com)
 [![Connect on LinkedIn](https://img.shields.io/badge/Connect%20on%20LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/khandokar-rashidul-islam)
 
 ---
